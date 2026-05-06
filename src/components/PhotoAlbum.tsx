@@ -33,8 +33,9 @@ const ALL_IMAGES = Array.from({ length: TOTAL_PAGES }, (_, i) =>
   REAL_IMAGES[i % REAL_IMAGES.length]
 );
 
-const MUSIC_URL =
-  'https://cdn.pixabay.com/audio/2022/02/22/audio_d1718ab41b.mp3';
+// const MUSIC_URL =
+//   'https://cdn.pixabay.com/audio/2022/02/22/audio_d1718ab41b.mp3';
+const MUSIC_URL = '/audio/bg.mp3';
 
 // Sheets rendered each side of current page
 const RENDER_WINDOW = 2;
@@ -232,7 +233,7 @@ export function PhotoAlbum() {
           >
             <RotateCwIcon className="w-4 h-4 md:w-5 md:h-5" />
             <span className="text-xs md:text-sm font-['Inter'] tracking-wide hidden sm:inline">
-              {isLandscape ? 'Portrait' : 'Landscape'}
+              {isLandscape ? 'Rotate' : 'Rotate'}
             </span>
           </button>
         </div>
